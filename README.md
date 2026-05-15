@@ -1,4 +1,4 @@
-# BankingSystemJava
+﻿# BankingSystemJava
 
 Java OOP + JDBC + MySQL ile hazirlanmis sade bank sistemi. Layihe CV ve portfolio ucun uygundur: istifadeci qeydiyyati, login, hesab balansi, pul yatirma, pul cixarma, transfer ve transaction history funksiyalari var.
 
@@ -62,6 +62,3 @@ mvn clean compile
 mvn exec:java
 ```
 
-## CV ucun tesvir
-
-**Banking System Java** - Java, JDBC ve MySQL istifade edilerek OOP prinsipleri ile hazirlanmis konsol esasli bank tetbiqi. Layihede istifadeci qeydiyyati ve login, avtomatik bank hesabi yaratma, balans idareetmesi, deposit/withdraw, hesablararasi transfer ve transaction history modullari hazirlanib. Melumat bazasi emeliyyatlari DAO pattern ile ayrilib ve pul emeliyyatlarinda data consistency ucun SQL transactions istifade olunub.

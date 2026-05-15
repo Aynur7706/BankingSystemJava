@@ -35,6 +35,10 @@ database/
 - JDBC `PreparedStatement` istifadesi
 - Transfer ve balans emeliyyatlarinda SQL transaction istifadesi
 
+## Screenshot
+
+![BankingSystemJava console preview](docs/screenshots/banking-console.png)
+
 ## MySQL setup
 
 1. MySQL-de `database/schema.sql` faylini ise sal:
